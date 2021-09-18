@@ -1,8 +1,10 @@
-# Installing Synthesis
+# 1. Install Synthesis
 [Synthesis Install Guide](https://github.com/Mutagen-Modding/Synthesis/wiki/Installation)
 
-# Installing Actor Edge Glow Remover
-## Git Repository
+# 2. Install Actor Edge Glow Remover
+You can install the **External Version** or by using the **Git Repository** available through the Synthesis GUI.
+
+### Git Repository
 
 1.  Launch Synthesis and click the ***Git Repository*** icon in the top-left corner.  
     ![](https://i.imgur.com/6ko5sQW.png)
@@ -16,10 +18,7 @@
 4.  Tick the box next to ***Actor-Edge-Glow-Remover*** to activate it.  
     ![](https://i.imgur.com/nfSNHhk.png)  
 
-5.  Click the ***Run*** button below the active patcher list.  
-    ![](https://i.imgur.com/v6J3qrc.png)
-
-## External Patcher Version
+### External Version
 *Note: You won't get update notifications or be able to use the Settings menu with the external version.*  
 *You can still access the settings by editing this file: `Synthesis/Data/Actor-Edge-Glow-Remover/settings.json`*  
 *If the settings file doesn't exist, run the patcher once to generate it.*
@@ -36,4 +35,6 @@
 
 5.  Click the Confirm button at the bottom when it lights up, and activate the patcher on the main menu.  
 
-6.  Click the Run button below the active patcher list.  
+# 3. Run the Patcher
+Simply click the **Run** button at the bottom to generate the patch.  
+&nbsp;&nbsp;&nbsp;&nbsp;![](https://i.imgur.com/v6J3qrc.png)
