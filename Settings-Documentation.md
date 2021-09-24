@@ -25,6 +25,11 @@
   *Type: List<FormLink<EffectShader>>*  
   Effect shaders specified here will not be patched, regardless of whether they appear on the whitelist or not.
 
+## Common Names
+  *Type: List<string>*  
+  The common names list acts like an extension to the whitelist, and like the *Whitelist*, only functions when *Enable Whitelist* is checked/true.  
+  All Editor IDs are checked to see if they contain any Common Names, and if they do, that record is considered to be whitelisted and will be patched so long as it does not appear on the blacklist.
+
 ## Other Effect Shader Settings
   The other values here correspond with **EFSH** subrecords, and share the same names.
 
@@ -54,3 +59,8 @@
 ## Blacklist
   ![](https://i.imgur.com/097nU0K.png)  
   Art Objects specified here will not be patched, regardless of whether they appear on the whitelist or not.
+
+## Common Names
+  *Type: List<string>*  
+  The common names list acts like an extension to the whitelist, and like the *Whitelist*, only functions when *Enable Whitelist* is checked/true.  
+  All Editor IDs are checked to see if they contain any Common Names, and if they do, that record is considered to be whitelisted and will be patched so long as it does not appear on the blacklist.
